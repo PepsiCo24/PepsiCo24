@@ -5,10 +5,13 @@
 中国地质大学（武汉）计算机硕士在读。关注 Agent 与 LLM，做检索、记忆和工具执行能真正落地的智能体系统。
 
 <p>
-  <a href="https://github.com/PepsiCo24/AGI_Saber"><img src="assets/badges/link-agi-saber.svg" height="28" alt="AGI Saber"></a>
-  <a href="https://github.com/DrawOffer"><img src="assets/badges/link-drawoffer.svg" height="28" alt="DrawOffer"></a>
-  <a href="https://github.com/AGI-Core"><img src="assets/badges/link-agi-core.svg" height="28" alt="AGI-Core"></a>
-  <a href="https://blog.csdn.net/2301_79227549"><img src="assets/badges/link-csdn.svg" height="28" alt="CSDN"></a>
+  <a href="https://github.com/PepsiCo24/AGI_Saber">AGI Saber</a>
+  ·
+  <a href="https://github.com/DrawOffer">DrawOffer</a>
+  ·
+  <a href="https://github.com/AGI-Core">AGI-Core</a>
+  ·
+  <a href="https://blog.csdn.net/2301_79227549">CSDN</a>
 </p>
 
 </div>
@@ -18,13 +21,6 @@
 ## AGI Saber
 
 [AGI_Saber](https://github.com/PepsiCo24/AGI_Saber) 是面向对话、知识库和工具调用的智能体工作台。核心是三路混合检索、三层记忆，以及可恢复的 ReAct 执行。
-
-<p align="center">
-  <img src="assets/badges/chip-python.svg" height="28" alt="Python">
-  <img src="assets/badges/chip-rag.svg" height="28" alt="混合检索">
-  <img src="assets/badges/chip-memory.svg" height="28" alt="三层记忆">
-  <img src="assets/badges/chip-react.svg" height="28" alt="ReAct">
-</p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/PepsiCo24/AGI_Saber/python/docs/assets/workspace.png" alt="AGI Saber 工作台" width="92%">
@@ -102,25 +98,10 @@
 
 热门方向：RAG、长期记忆、工具调用、ReAct 编排、多智能体协作。
 
-<p>
-  <img src="assets/badges/chip-python.svg" height="28" alt="Python">
-  <img src="assets/badges/stack-langgraph.svg" height="28" alt="LangGraph">
-  <img src="assets/badges/stack-langchain.svg" height="28" alt="LangChain">
-  <img src="assets/badges/stack-milvus.svg" height="28" alt="Milvus">
-  <img src="assets/badges/stack-es.svg" height="28" alt="Elasticsearch">
-  <img src="assets/badges/stack-neo4j.svg" height="28" alt="Neo4j">
-  <img src="assets/badges/stack-fastapi.svg" height="28" alt="FastAPI">
-  <img src="assets/badges/stack-docker.svg" height="28" alt="Docker">
-</p>
+技术栈：Python、LangGraph、LangChain、Milvus、Elasticsearch、Neo4j、FastAPI、Docker。
 
 ### LLM
 
 热门方向：多模态生成、上下文工程、推理加速与量化、模型评测。
 
-<p>
-  <img src="assets/badges/chip-python.svg" height="28" alt="Python">
-  <img src="assets/badges/stack-pytorch.svg" height="28" alt="PyTorch">
-  <img src="assets/badges/stack-diffusers.svg" height="28" alt="Diffusers">
-  <img src="assets/badges/stack-comfyui.svg" height="28" alt="ComfyUI">
-  <img src="assets/badges/stack-sglang.svg" height="28" alt="SGLang">
-</p>
+技术栈：Python、PyTorch、Diffusers、ComfyUI、SGLang。
