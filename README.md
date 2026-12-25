@@ -2,7 +2,7 @@
 
 # 赵奎印
 
-中国地质大学（武汉）计算机硕士在读。关注大模型、Agent 与算法，做检索、记忆和工具执行能真正落地的智能体系统。
+中国地质大学（武汉）计算机硕士在读。关注 Agent 与 LLM，做检索、记忆和工具执行能真正落地的智能体系统。
 
 <p>
   <a href="https://github.com/PepsiCo24/AGI_Saber"><img src="assets/badges/link-agi-saber.svg" height="28" alt="AGI Saber"></a>
@@ -20,7 +20,6 @@
 [AGI_Saber](https://github.com/PepsiCo24/AGI_Saber) 是面向对话、知识库和工具调用的智能体工作台。核心是三路混合检索、三层记忆，以及可恢复的 ReAct 执行。
 
 <p align="center">
-  <img src="https://img.shields.io/github/stars/PepsiCo24/AGI_Saber?style=flat-square&logo=github&logoColor=white&label=Stars&color=3b5bdb" height="28" alt="AGI Saber stars">
   <img src="assets/badges/chip-python.svg" height="28" alt="Python">
   <img src="assets/badges/chip-rag.svg" height="28" alt="混合检索">
   <img src="assets/badges/chip-memory.svg" height="28" alt="三层记忆">
@@ -64,7 +63,56 @@
 | 竞赛 / 成果 | 成绩 |
 | --- | --- |
 | 第十九届“挑战杯”课外学术科技作品竞赛 | 省级特等奖 |
-| 第十六届全国大学生数学竞赛（非数学 A 类） | 省级一等奖 |
+| 第十七届全国大学生数学竞赛（非数学 A 类） | 省级一等奖 |
 | CCPC 河南省大学生程序设计竞赛 | 铜奖 |
+| 2023 美国大学生数学建模竞赛（MCM/ICM） | Meritorious Winner（M 奖） |
+| 2024 全国大学生数学建模竞赛 | 省级三等奖 |
+| 河南工业大学第十三届数学建模竞赛 | 本科组一等奖 |
 | 第十五届蓝桥杯软件 C++ B 组 | 省级二等奖 |
+| 第十六届蓝桥杯软件 C++ B 组 | 省级二等奖 |
 | 《电脑知识与技术》2026 年第 22 卷第 21 期 | 第一作者论文 |
+
+---
+
+## 证书与英语
+
+| 证书 | 说明 |
+| --- | --- |
+| 大学英语四级（CET-4） | 2023 年 6 月，495 分 |
+| 大学英语六级（CET-6） | 2023 年 12 月，454 分 |
+| 全国计算机等级考试二级 | C 语言程序设计，良好 |
+| 中国篮球协会裁判员证书 | 篮球二级 |
+| 攀拓 PAT 程序设计能力测评 | 基础级、乙级 |
+| 郑州市第二届大学生社会企业发展论坛 | 青年代表 |
+| CSDN 高校推广大使 | 原创 50+ 篇，访问量 3 万+ |
+
+---
+
+## 技术方向
+
+### Agent
+
+热门方向：RAG、长期记忆、工具调用、ReAct 编排、多智能体协作。
+
+<p>
+  <img src="assets/badges/chip-python.svg" height="28" alt="Python">
+  <img src="assets/badges/stack-langgraph.svg" height="28" alt="LangGraph">
+  <img src="assets/badges/stack-langchain.svg" height="28" alt="LangChain">
+  <img src="assets/badges/stack-milvus.svg" height="28" alt="Milvus">
+  <img src="assets/badges/stack-es.svg" height="28" alt="Elasticsearch">
+  <img src="assets/badges/stack-neo4j.svg" height="28" alt="Neo4j">
+  <img src="assets/badges/stack-fastapi.svg" height="28" alt="FastAPI">
+  <img src="assets/badges/stack-docker.svg" height="28" alt="Docker">
+</p>
+
+### LLM
+
+热门方向：多模态生成、上下文工程、推理加速与量化、模型评测。
+
+<p>
+  <img src="assets/badges/chip-python.svg" height="28" alt="Python">
+  <img src="assets/badges/stack-pytorch.svg" height="28" alt="PyTorch">
+  <img src="assets/badges/stack-diffusers.svg" height="28" alt="Diffusers">
+  <img src="assets/badges/stack-comfyui.svg" height="28" alt="ComfyUI">
+  <img src="assets/badges/stack-sglang.svg" height="28" alt="SGLang">
+</p>
