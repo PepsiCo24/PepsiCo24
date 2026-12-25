@@ -78,19 +78,19 @@
 
 <table>
   <tr>
-    <td width="50%"><img src="assets/certs/cet4.svg" height="28" alt="CET-4"> 大学英语四级（CET-4）</td>
-    <td width="50%"><img src="assets/certs/cet6.svg" height="28" alt="CET-6"> 大学英语六级（CET-6）</td>
+    <td width="50%">大学英语四级（CET-4）</td>
+    <td width="50%">大学英语六级（CET-6）</td>
   </tr>
   <tr>
-    <td><img src="assets/certs/ncre.svg" height="28" alt="计算机二级"> 全国计算机等级考试二级 · C 语言程序设计</td>
-    <td><img src="assets/certs/referee.svg" height="28" alt="篮球裁判"> 中国篮球协会裁判员证书 · 篮球二级</td>
+    <td>全国计算机等级考试二级 · C 语言程序设计</td>
+    <td>中国篮球协会裁判员证书 · 篮球二级</td>
   </tr>
   <tr>
-    <td><img src="assets/certs/pat.svg" height="28" alt="PAT"> 攀拓 PAT 程序设计 · 基础级、乙级</td>
-    <td><img src="assets/certs/youth.svg" height="28" alt="青年代表"> 郑州市第二届大学生社会企业发展论坛 · 青年代表</td>
+    <td>攀拓 PAT 程序设计 · 基础级、乙级</td>
+    <td>郑州市第二届大学生社会企业发展论坛 · 青年代表</td>
   </tr>
   <tr>
-    <td colspan="2"><img src="assets/certs/csdn.svg" height="28" alt="CSDN"> CSDN 高校推广大使</td>
+    <td colspan="2">CSDN 高校推广大使</td>
   </tr>
 </table>
 
