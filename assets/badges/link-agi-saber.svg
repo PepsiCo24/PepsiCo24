@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="118" height="28" viewBox="0 0 118 28" role="img" aria-label="AGI Saber">
+  <rect width="118" height="28" rx="8" fill="#3b5bdb"/>
+  <g transform="translate(9 5.5) scale(0.68)" fill="#ffffff">
+    <path d="M12 2.2 13.7 8.1 19.8 9.2 13.7 10.4 12 16.3 10.3 10.4 4.2 9.2 10.3 8.1Z M18.2 14.2 19 16.8 21.6 17.5 19 18.2 18.2 20.8 17.4 18.2 14.8 17.5 17.4 16.8Z"/>
+  </g>
+  <text x="34" y="18.5" fill="#ffffff" font-family="PingFang SC, Noto Sans SC, Helvetica, Arial, sans-serif" font-size="12" font-weight="600">AGI Saber</text>
+</svg>

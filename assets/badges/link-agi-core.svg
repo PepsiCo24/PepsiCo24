@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="116" height="28" viewBox="0 0 116 28" role="img" aria-label="AGI-Core">
+  <rect width="116" height="28" rx="8" fill="#1d4ed8"/>
+  <g transform="translate(9 5.5) scale(0.66)" fill="#ffffff">
+    <path d="M12 2.4 20.2 7v10L12 21.6 3.8 17V7L12 2.4Zm0 3.1L6.6 8.6v6.8L12 18.5l5.4-3.1V8.6L12 5.5Zm0 3.2a3.3 3.3 0 1 1 0 6.6 3.3 3.3 0 0 1 0-6.6Z"/>
+  </g>
+  <text x="34" y="18.5" fill="#ffffff" font-family="PingFang SC, Noto Sans SC, Helvetica, Arial, sans-serif" font-size="12" font-weight="600">AGI-Core</text>
+</svg>

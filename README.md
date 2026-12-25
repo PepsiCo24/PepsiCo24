@@ -5,16 +5,10 @@
 中国地质大学（武汉）计算机硕士在读。关注大模型、Agent 与算法，做检索、记忆和工具执行能真正落地的智能体系统。
 
 <p>
-  <img src="https://img.shields.io/badge/%E5%A4%A7%E6%A8%A1%E5%9E%8B-LLM-1d4ed8?style=flat-square" alt="大模型">
-  <img src="https://img.shields.io/badge/Agent-RAG%20%C2%B7%20Memory%20%C2%B7%20ReAct-0f766e?style=flat-square" alt="Agent">
-  <img src="https://img.shields.io/badge/%E7%AE%97%E6%B3%95-Retrieval%20%C2%B7%20Eval-3b5bdb?style=flat-square" alt="算法">
-</p>
-
-<p>
-  <a href="https://github.com/PepsiCo24/AGI_Saber"><img src="https://img.shields.io/badge/AGI%20Saber-Agent%20Workbench-3b5bdb?style=flat-square&logo=github&logoColor=white" alt="AGI Saber"></a>
-  <a href="https://github.com/DrawOffer"><img src="https://img.shields.io/badge/DrawOffer-Community-0f766e?style=flat-square&logo=github&logoColor=white" alt="DrawOffer"></a>
-  <a href="https://github.com/AGI-Core"><img src="https://img.shields.io/badge/AGI--Core-Community-1d4ed8?style=flat-square&logo=github&logoColor=white" alt="AGI-Core"></a>
-  <a href="https://blog.csdn.net/2301_79227549"><img src="https://img.shields.io/badge/CSDN-Blog-fc5531?style=flat-square&logo=csdn&logoColor=white" alt="CSDN"></a>
+  <a href="https://github.com/PepsiCo24/AGI_Saber"><img src="assets/badges/link-agi-saber.svg" height="28" alt="AGI Saber"></a>
+  <a href="https://github.com/DrawOffer"><img src="assets/badges/link-drawoffer.svg" height="28" alt="DrawOffer"></a>
+  <a href="https://github.com/AGI-Core"><img src="assets/badges/link-agi-core.svg" height="28" alt="AGI-Core"></a>
+  <a href="https://blog.csdn.net/2301_79227549"><img src="assets/badges/link-csdn.svg" height="28" alt="CSDN"></a>
 </p>
 
 </div>
@@ -26,11 +20,11 @@
 [AGI_Saber](https://github.com/PepsiCo24/AGI_Saber) 是面向对话、知识库和工具调用的智能体工作台。核心是三路混合检索、三层记忆，以及可恢复的 ReAct 执行。
 
 <p align="center">
-  <img src="https://img.shields.io/github/stars/PepsiCo24/AGI_Saber?style=flat-square&label=stars&color=3b5bdb" alt="AGI Saber stars">
-  <img src="https://img.shields.io/github/languages/top/PepsiCo24/AGI_Saber?style=flat-square&color=1d4ed8" alt="AGI Saber language">
-  <img src="https://img.shields.io/badge/RAG-Hybrid%20Search-0f766e?style=flat-square" alt="Hybrid Search">
-  <img src="https://img.shields.io/badge/Memory-3%20Layers-3b5bdb?style=flat-square" alt="Layered Memory">
-  <img src="https://img.shields.io/badge/Runtime-ReAct-1e293b?style=flat-square" alt="ReAct">
+  <img src="https://img.shields.io/github/stars/PepsiCo24/AGI_Saber?style=flat-square&logo=github&logoColor=white&label=Stars&color=3b5bdb" height="28" alt="AGI Saber stars">
+  <img src="assets/badges/chip-python.svg" height="28" alt="Python">
+  <img src="assets/badges/chip-rag.svg" height="28" alt="混合检索">
+  <img src="assets/badges/chip-memory.svg" height="28" alt="三层记忆">
+  <img src="assets/badges/chip-react.svg" height="28" alt="ReAct">
 </p>
 
 <p align="center">
@@ -74,44 +68,3 @@
 | CCPC 河南省大学生程序设计竞赛 | 铜奖 |
 | 第十五届蓝桥杯软件 C++ B 组 | 省级二等奖 |
 | 《电脑知识与技术》2026 年第 22 卷第 21 期 | 第一作者论文 |
-
----
-
-## 技术方向
-
-### 大模型
-
-Transformer、多模态生成、提示词与上下文工程、推理加速与量化评测。
-
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch">
-  <img src="https://img.shields.io/badge/Diffusers-111827?style=flat-square" alt="Diffusers">
-  <img src="https://img.shields.io/badge/ComfyUI-111827?style=flat-square" alt="ComfyUI">
-  <img src="https://img.shields.io/badge/SGLang-0f766e?style=flat-square" alt="SGLang">
-</p>
-
-### Agent
-
-RAG、三层记忆、知识图谱、工具调用、ReAct 编排与可恢复执行。
-
-<p>
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain">
-  <img src="https://img.shields.io/badge/LangGraph-1d4ed8?style=flat-square" alt="LangGraph">
-  <img src="https://img.shields.io/badge/Milvus-00A1EA?style=flat-square" alt="Milvus">
-  <img src="https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white" alt="Elasticsearch">
-  <img src="https://img.shields.io/badge/Neo4j-4581C3?style=flat-square&logo=neo4j&logoColor=white" alt="Neo4j">
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
-</p>
-
-### 算法
-
-混合检索与排序融合、检索与生成评测、目标检测，以及竞赛中的算法与建模训练。
-
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++">
-  <img src="https://img.shields.io/badge/Retrieval-RRF%20Fusion-3b5bdb?style=flat-square" alt="RRF Fusion">
-  <img src="https://img.shields.io/badge/Eval-Recall%20%2F%20MRR-0f766e?style=flat-square" alt="Retrieval Evaluation">
-</p>
